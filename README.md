@@ -111,6 +111,7 @@ On first use, your AI can store its own persistent operating rules under `agent.
 
 - `RSE_MEM_DB` — Custom path for your encrypted vault file (default: `~/.rse_memory/community_memory.enc`).
 - `RSE_MEM_PASSPHRASE` — Custom vault passphrase.
+- ~/.rse_memory/trv_witness.log — Local OS-boundary audit log written by rse_mem_server (records file and environment accesses without ever logging stored values or passphrases, so you can verify zero outbound network calls).
 
 > **No password recovery:** Set `RSE_MEM_PASSPHRASE` before storing memories (or on a fresh vault via `RSE_MEM_DB`), and keep the exact same passphrase across all connected clients. If you forget a custom passphrase, neither `rse mem` nor TRV Labs can recover your vault.
 
