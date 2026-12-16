@@ -6,7 +6,7 @@
 
 Not a vector database. Not RAG. Not lossy summaries. Whatever your AI saves or learns comes back **verbatim** — or `rse mem` returns `MISS` when nothing is stored, or `UNAVAILABLE` if the vault was altered on disk.
 
-- **Website & Docs:** https://rsemem.trvlabs.com
+- **Website & Docs:** [Rse-mem](https://rsemem.trvlabs.com)
 - **Built by:** [TRV Labs](https://trvlabs.com) · **Powered by BTGS**
 
 ---
